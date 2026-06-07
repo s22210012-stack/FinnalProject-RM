@@ -1,0 +1,234 @@
+/* =========================
+   RESET & GLOBAL
+========================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f9;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    width: 250px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, #b50f0f, #bf1b1b);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+/* HEADER SIDEBAR */
+.sidebar h2 {
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   MENU
+========================= */
+.menu-title {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* FIX JARAK MENU */
+.menu a {
+    display: block;
+    padding: 10px;
+    margin-top: 8px; /* FIX dari 50px */
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.menu a.active {
+    background: rgba(255,255,255,0.3);
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+    margin-left: 250px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =========================
+   FORM
+========================= */
+form {
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+/* INPUT */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ba1515;
+}
+
+/* =========================
+   TABLE
+========================= */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #464646;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* =========================
+   BUTTONS (FIX GLOBAL)
+========================= */
+.btn-save {
+    width: 100%;
+    padding: 12px;
+    background: #b31515;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* =========================
+   DASHBOARD CARD
+========================= */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card-box {
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card-box:hover {
+    transform: translateY(-5px);
+}
+
+.card-box h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.card-box h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+/* WARNA */
+.card-box.asset {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+}
+
+.card-box.vuln {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: white;
+}
+
+.card-box.threat {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+}
+
+.card-box.control {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+}
+
+.card-box.risk {
+    background: linear-gradient(135deg, #111827, #000000);
+    color: white;
+}
+
+/* =========================
+   TOP HEADER
+========================= */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.btn-logout {
+    background: #dc2626;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn-logout:hover {
+    background: #b91c1c;
+}
